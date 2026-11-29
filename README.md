@@ -1,41 +1,34 @@
-Olá! 👋
+# Olá! 👋 Eu sou Marcos Okamoto
 
-Atualmente estou estudando desenvolvimento web, com foco nos fundamentos de HTML, CSS e JavaScript.
+## Desenvolvedor em formação | Aprendizado contínuo e projetos práticos
 
-Estou no processo de aprendizado e buscando desenvolver minhas habilidades por meio de estudos e projetos práticos.
+Atualmente estou estudando desenvolvimento web, com foco nos fundamentos de **HTML5, CSS3 e JavaScript**.
 
-Ainda estou explorando as diferentes áreas do desenvolvimento para entender melhor qual caminho seguir, seja Front-end, Back-end ou Full Stack.
+Estou construindo minha trajetória na área de tecnologia por meio de estudos, experimentação e desenvolvimento de projetos práticos.
 
-📚 Atualmente estudando
+Acredito que a evolução acontece com dedicação, curiosidade e prática constante. Por isso, busco transformar cada aprendizado em novas experiências e aplicações.
+
+## 📚 Atualmente estudando
 
 - HTML5
 - CSS3
 - JavaScript
 - Git e GitHub
 
-🎯 Próximos passos
+## 🎯 Objetivos
 
-Meu objetivo é continuar aprendendo, colocar os conhecimentos em prática e construir projetos que contribuam para minha evolução como desenvolvedor.
+Meu objetivo é aprofundar meus conhecimentos em desenvolvimento web, fortalecer minha base técnica e desenvolver projetos cada vez mais completos.
 
-📂 Meus projetos
+Também estou explorando diferentes áreas da programação para descobrir qual caminho seguir, seja Front-end, Back-end ou Full Stack.
 
-Aqui compartilho alguns dos projetos que desenvolvo durante meus estudos, incluindo exercícios e aplicações práticas.
+## 📂 Projetos
 
----
+Neste perfil compartilho projetos desenvolvidos durante minha jornada de aprendizado, incluindo experimentos, aplicações práticas e iniciativas independentes.
 
-Este perfil acompanha minha evolução nos estudos e será atualizado conforme eu aprender novas tecnologias e desenvolver novos projetos.
+Cada projeto representa uma oportunidade de colocar conhecimentos em prática, enfrentar desafios e evoluir como desenvolvedor.
 
-<!--
-**marcosokamoto/marcosokamoto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Evolução contínua
 
-Here are some ideas to get you started:
+Este perfil acompanha minha trajetória de aprendizado e será atualizado conforme eu adquirir novos conhecimentos, explorar tecnologias e desenvolver novos projetos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Estudando. Desenvolvendo. Evoluindo.**
