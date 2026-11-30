@@ -1,7 +1,7 @@
 
 /* =========================================
    IDENTIDADE VISUAL - PORTFÓLIO
-   ========================================= */
+========================================= */
 
 :root {
     color-scheme: dark;
@@ -38,7 +38,7 @@
 
 /* =========================================
    TEMA CLARO
-   ========================================= */
+========================================= */
 
 html[data-theme="light"] {
     color-scheme: light;
@@ -68,7 +68,7 @@ html[data-theme="light"] {
 
 /* =========================================
    CONFIGURAÇÕES GERAIS
-   ========================================= */
+========================================= */
 
 * {
     margin: 0;
@@ -132,7 +132,7 @@ button {
 
 /* =========================================
    CABEÇALHO
-   ========================================= */
+========================================= */
 
 .header {
     min-height: 530px;
@@ -260,7 +260,7 @@ button {
 
 /* =========================================
    APRESENTAÇÃO
-   ========================================= */
+========================================= */
 
 .hero {
     max-width: 700px;
@@ -342,7 +342,7 @@ button {
 
 /* =========================================
    SEÇÕES GERAIS
-   ========================================= */
+========================================= */
 
 .section {
     padding: 85px 10%;
@@ -377,7 +377,7 @@ button {
 
 /* =========================================
    SOBRE MIM
-   ========================================= */
+========================================= */
 
 .sobre {
     background: var(--bg-primary);
@@ -404,7 +404,7 @@ button {
 
 /* =========================================
    HABILIDADES
-   ========================================= */
+========================================= */
 
 .habilidades {
     background: var(--bg-secondary);
@@ -458,7 +458,7 @@ button {
 
 /* =========================================
    PROJETOS
-   ========================================= */
+========================================= */
 
 .projetos {
     background: var(--bg-primary);
@@ -466,12 +466,12 @@ button {
 
 .project-container {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 
     align-items: stretch;
     gap: 24px;
 
-    max-width: 1050px;
+    max-width: 1200px;
     margin: 0 auto;
 
     text-align: left;
@@ -568,8 +568,8 @@ button {
 }
 
 /* =========================================
-   IDENTIDADE ORBIT
-   ========================================= */
+   IDENTIDADE DOS PROJETOS
+========================================= */
 
 .project-featured {
     border-color: rgba(139, 92, 246, 0.55);
@@ -615,7 +615,8 @@ button {
 }
 
 .orbit-brand,
-.devlab-brand {
+.devlab-brand,
+.texto-brand {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -630,7 +631,8 @@ button {
 }
 
 .orbit-symbol,
-.devlab-symbol {
+.devlab-symbol,
+.texto-symbol {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -645,6 +647,12 @@ button {
 
     font-size: 24px;
     letter-spacing: 0;
+}
+
+.texto-symbol {
+    background: var(--secondary);
+    color: #0b0d12;
+    font-weight: 900;
 }
 
 .project-footer {
@@ -680,7 +688,17 @@ button {
     border-radius: 50%;
 }
 
-/* LINKS DOS PROJETOS */
+/* =========================================
+   LINKS DOS PROJETOS
+========================================= */
+
+.project-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    width: 100%;
+}
 
 .project-link {
     display: inline-flex;
@@ -690,6 +708,7 @@ button {
 
     width: 100%;
 
+    min-height: 44px;
     padding: 11px 18px;
 
     background: var(--primary-strong);
@@ -702,6 +721,7 @@ button {
 
     font-size: 13px;
     font-weight: 700;
+    text-align: center;
 
     transition:
         background var(--transition),
@@ -720,9 +740,21 @@ button {
     font-size: 17px;
 }
 
+.project-link-secondary {
+    background: transparent;
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.project-link-secondary:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
 /* =========================================
    CONTATO
-   ========================================= */
+========================================= */
 
 .contato {
     background: var(--bg-secondary);
@@ -786,7 +818,7 @@ button {
 
 /* =========================================
    RODAPÉ
-   ========================================= */
+========================================= */
 
 .footer {
     background: var(--bg-secondary);
@@ -824,8 +856,17 @@ button {
 }
 
 /* =========================================
-   TABLETS
-   ========================================= */
+   TABLETS E TELAS INTERMEDIÁRIAS
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .project-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
 
 @media (max-width: 900px) {
 
@@ -859,7 +900,7 @@ button {
 
 /* =========================================
    CELULARES
-   ========================================= */
+========================================= */
 
 @media (max-width: 768px) {
 
@@ -912,7 +953,7 @@ button {
 
 /* =========================================
    TELAS PEQUENAS
-   ========================================= */
+========================================= */
 
 @media (max-width: 480px) {
 
@@ -962,7 +1003,8 @@ button {
     }
 
     .orbit-brand,
-    .devlab-brand {
+    .devlab-brand,
+    .texto-brand {
         font-size: 22px;
     }
 
@@ -979,7 +1021,7 @@ button {
 
 /* =========================================
    ACESSIBILIDADE
-   ========================================= */
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
