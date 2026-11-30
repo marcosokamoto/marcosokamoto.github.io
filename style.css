@@ -649,9 +649,11 @@ button {
     letter-spacing: 0;
 }
 
+/* TEXTO - MESMO PADRÃO VISUAL DOS DEMAIS PROJETOS */
+
 .texto-symbol {
-    background: var(--secondary);
-    color: #0b0d12;
+    background: var(--primary-strong);
+    color: #ffffff;
     font-weight: 900;
 }
 
