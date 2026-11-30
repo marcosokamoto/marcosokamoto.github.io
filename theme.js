@@ -2,7 +2,7 @@
 /* =========================================
    GERENCIADOR DE TEMA
    Tema escuro / Tema claro
-   ========================================= */
+========================================= */
 
 (() => {
     "use strict";
@@ -16,7 +16,6 @@
     }
 
     const themeIcon = toggleButton.querySelector(".theme-icon");
-    const themeLabel = toggleButton.querySelector(".theme-label");
 
     const themeColor = document.querySelector(
         'meta[name="theme-color"]'
@@ -61,14 +60,15 @@
             themeIcon.textContent = isDark ? "☀" : "☾";
         }
 
-        if (themeLabel) {
-            themeLabel.textContent = isDark
-                ? "Modo claro"
-                : "Modo escuro";
-        }
-
         toggleButton.setAttribute(
             "aria-label",
+            isDark
+                ? "Ativar tema claro"
+                : "Ativar tema escuro"
+        );
+
+        toggleButton.setAttribute(
+            "title",
             isDark
                 ? "Ativar tema claro"
                 : "Ativar tema escuro"

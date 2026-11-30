@@ -222,15 +222,18 @@ button {
     color: var(--primary);
 }
 
-/* BOTÃO DE TEMA */
+/* BOTÃO COMPACTO DE TEMA */
 
 .theme-toggle {
-    display: flex;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    padding: 0;
+
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 9px;
-
-    padding: 10px 15px;
 
     border: 1px solid var(--border-color);
     border-radius: var(--radius-sm);
@@ -244,8 +247,6 @@ button {
         background var(--transition),
         border-color var(--transition),
         color var(--transition);
-
-    font-size: 13px;
 }
 
 .theme-toggle:hover {
@@ -883,7 +884,7 @@ button {
     }
 
     .navbar {
-        justify-content: center;
+        justify-content: space-between;
     }
 
     .project-container {
@@ -966,10 +967,6 @@ button {
 
     .logo-icon {
         font-size: 19px;
-    }
-
-    .theme-toggle {
-        padding: 9px 12px;
     }
 
     .hero {
