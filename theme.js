@@ -1,13 +1,10 @@
-
 /* =========================================
-   GERENCIADOR DE TEMA
-   Tema escuro / Tema claro
+GERENCIADOR DE TEMA
+Tema escuro / Tema claro
 ========================================= */
 
 (() => {
     "use strict";
-
-    const STORAGE_KEY = "marcos-portfolio-theme";
 
     const toggleButton = document.getElementById("theme-toggle");
 
@@ -25,31 +22,8 @@
         "(prefers-color-scheme: dark)"
     );
 
-    function getSavedTheme() {
-        try {
-            return localStorage.getItem(STORAGE_KEY);
-        } catch (error) {
-            return null;
-        }
-    }
-
-    function saveTheme(theme) {
-        try {
-            localStorage.setItem(STORAGE_KEY, theme);
-        } catch (error) {
-            // O site continua funcionando sem armazenamento.
-        }
-    }
-
-    function getInitialTheme() {
-        const savedTheme = getSavedTheme();
-
-        if (savedTheme === "dark" || savedTheme === "light") {
-            return savedTheme;
-        }
-
-        return systemPreference.matches ? "dark" : "light";
-    }
+    let currentTheme = systemPreference.matches ? "dark" : "light";
+    let manualSelection = false;
 
     function applyTheme(theme) {
         const isDark = theme === "dark";
@@ -60,24 +34,13 @@
             themeIcon.textContent = isDark ? "☀" : "☾";
         }
 
-        toggleButton.setAttribute(
-            "aria-label",
-            isDark
-                ? "Ativar tema claro"
-                : "Ativar tema escuro"
-        );
+        const label = isDark
+            ? "Ativar tema claro"
+            : "Ativar tema escuro";
 
-        toggleButton.setAttribute(
-            "title",
-            isDark
-                ? "Ativar tema claro"
-                : "Ativar tema escuro"
-        );
-
-        toggleButton.setAttribute(
-            "aria-pressed",
-            String(isDark)
-        );
+        toggleButton.setAttribute("aria-label", label);
+        toggleButton.setAttribute("title", label);
+        toggleButton.setAttribute("aria-pressed", String(isDark));
 
         if (themeColor) {
             themeColor.setAttribute(
@@ -87,20 +50,26 @@
         }
     }
 
-    let currentTheme = getInitialTheme();
-
     applyTheme(currentTheme);
 
     toggleButton.addEventListener("click", () => {
+        manualSelection = true;
 
         currentTheme = currentTheme === "dark"
             ? "light"
             : "dark";
 
         applyTheme(currentTheme);
+    });
 
-        saveTheme(currentTheme);
+    systemPreference.addEventListener("change", (event) => {
+        if (manualSelection) {
+            return;
+        }
 
+        currentTheme = event.matches ? "dark" : "light";
+
+        applyTheme(currentTheme);
     });
 
 })();
