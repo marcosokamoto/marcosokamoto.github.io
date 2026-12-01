@@ -79,6 +79,8 @@ CONFIGURAÇÕES GERAIS
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 25px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
@@ -225,10 +227,10 @@ CABEÇALHO
 /* BOTÃO DE TEMA */
 
 .theme-toggle {
-    width: 36px;
-    height: 36px;
-    min-width: 36px;
-    min-height: 36px;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
     padding: 0;
 
     display: inline-flex;
@@ -264,8 +266,20 @@ APRESENTAÇÃO
 ========================================= */
 
 .hero {
+    width: 100%;
+    max-width: 1120px;
+
+    margin: 75px auto 0;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    align-items: center;
+    gap: 35px;
+}
+
+.hero-content {
+    min-width: 0;
     max-width: 700px;
-    margin-top: 105px;
 }
 
 .tag,
@@ -308,9 +322,371 @@ APRESENTAÇÃO
 
     color: var(--text-muted);
     font-size: 16px;
+    line-height: 1.8;
 }
 
-/* BOTÃO PRINCIPAL */
+/* =========================================
+ESFERA FUTURISTA
+========================================= */
+
+.hero-visual {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 10px 0 0;
+}
+
+.sphere-scene {
+    position: relative;
+
+    width: min(100%, 390px);
+    aspect-ratio: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    isolation: isolate;
+}
+
+/* LUMINOSIDADE AO REDOR DA ESFERA */
+
+.sphere-glow {
+    position: absolute;
+
+    width: 65%;
+    height: 65%;
+
+    border-radius: 50%;
+
+    background: var(--primary-strong);
+    opacity: 0.16;
+
+    filter: blur(48px);
+
+    animation: sphere-pulse 5s ease-in-out infinite;
+}
+
+/* NÚCLEO CENTRAL */
+
+.sphere-core {
+    position: relative;
+    z-index: 2;
+
+    width: 43%;
+    aspect-ratio: 1;
+
+    overflow: hidden;
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 30% 25%,
+            var(--primary) 0%,
+            #8b5cf6 18%,
+            var(--primary-strong) 43%,
+            #512a9b 70%,
+            var(--bg-primary) 100%
+        );
+
+    box-shadow:
+        0 0 28px rgba(139, 92, 246, 0.28),
+        0 0 75px rgba(112, 65, 199, 0.22),
+        inset -18px -18px 30px rgba(11, 13, 18, 0.48),
+        inset 10px 8px 20px rgba(196, 167, 255, 0.24);
+}
+
+/* REFLEXO DA ESFERA */
+
+.sphere-highlight {
+    position: absolute;
+
+    top: 12%;
+    left: 18%;
+
+    width: 35%;
+    height: 22%;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+    opacity: 0.45;
+
+    filter: blur(12px);
+
+    transform: rotate(-35deg);
+}
+
+/* TEXTURA INTERNA */
+
+.sphere-grid {
+    position: absolute;
+    inset: 0;
+
+    border-radius: 50%;
+
+    background:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0,
+            transparent 17px,
+            rgba(196, 167, 255, 0.13) 18px,
+            transparent 19px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0,
+            transparent 17px,
+            rgba(56, 189, 248, 0.10) 18px,
+            transparent 19px
+        );
+
+    opacity: 0.55;
+    mix-blend-mode: screen;
+}
+
+/* ANÉIS ORBITAIS */
+
+.orbit {
+    position: absolute;
+    z-index: 3;
+
+    top: 50%;
+    left: 50%;
+
+    border: 1px solid rgba(196, 167, 255, 0.48);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.orbit-one {
+    width: 82%;
+    height: 34%;
+
+    transform: translate(-50%, -50%) rotate(-28deg);
+
+    animation: orbit-rotate-one 18s linear infinite;
+}
+
+.orbit-two {
+    width: 88%;
+    height: 45%;
+
+    border-color: rgba(56, 189, 248, 0.55);
+
+    transform: translate(-50%, -50%) rotate(55deg);
+
+    animation: orbit-rotate-two 24s linear infinite;
+}
+
+.orbit-three {
+    width: 68%;
+    height: 90%;
+
+    border-color: rgba(139, 92, 246, 0.35);
+
+    transform: translate(-50%, -50%) rotate(65deg);
+
+    animation: orbit-rotate-three 30s linear infinite;
+}
+
+/* PONTOS DOS ANÉIS */
+
+.orbit-point {
+    position: absolute;
+
+    top: 50%;
+    right: -5px;
+
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+    box-shadow:
+        0 0 8px var(--primary),
+        0 0 18px rgba(139, 92, 246, 0.55);
+}
+
+.orbit-two .orbit-point {
+    top: auto;
+    right: auto;
+    bottom: 12%;
+    left: 8%;
+
+    width: 8px;
+    height: 8px;
+
+    background: var(--secondary);
+
+    box-shadow:
+        0 0 8px var(--secondary),
+        0 0 18px rgba(56, 189, 248, 0.5);
+}
+
+.orbit-three .orbit-point {
+    top: 15%;
+    right: 12%;
+
+    width: 6px;
+    height: 6px;
+
+    background: var(--primary);
+}
+
+/* PARTÍCULAS AO REDOR */
+
+.sphere-particle {
+    position: absolute;
+    z-index: 4;
+
+    display: block;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: var(--secondary);
+
+    box-shadow:
+        0 0 9px var(--secondary),
+        0 0 18px rgba(56, 189, 248, 0.45);
+}
+
+.particle-one {
+    top: 17%;
+    left: 22%;
+
+    animation: particle-float 4s ease-in-out infinite;
+}
+
+.particle-two {
+    top: 28%;
+    right: 12%;
+
+    width: 4px;
+    height: 4px;
+
+    background: var(--primary);
+
+    box-shadow: 0 0 12px var(--primary);
+
+    animation: particle-float 5s ease-in-out infinite reverse;
+}
+
+.particle-three {
+    right: 20%;
+    bottom: 18%;
+
+    width: 6px;
+    height: 6px;
+
+    animation: particle-float 4.5s ease-in-out infinite;
+}
+
+.particle-four {
+    bottom: 24%;
+    left: 12%;
+
+    width: 4px;
+    height: 4px;
+
+    background: var(--primary);
+
+    box-shadow: 0 0 12px var(--primary);
+
+    animation: particle-float 5.5s ease-in-out infinite reverse;
+}
+
+/* IDENTIFICAÇÃO VISUAL */
+
+.visual-caption {
+    display: inline-block;
+
+    margin-top: -3px;
+
+    color: var(--text-muted);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+/* =========================================
+ANIMAÇÕES DA ESFERA
+========================================= */
+
+@keyframes orbit-rotate-one {
+    from {
+        transform: translate(-50%, -50%) rotate(-28deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(332deg);
+    }
+}
+
+@keyframes orbit-rotate-two {
+    from {
+        transform: translate(-50%, -50%) rotate(55deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(-305deg);
+    }
+}
+
+@keyframes orbit-rotate-three {
+    from {
+        transform: translate(-50%, -50%) rotate(65deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(425deg);
+    }
+}
+
+@keyframes sphere-pulse {
+    0%,
+    100% {
+        opacity: 0.12;
+        transform: scale(0.92);
+    }
+
+    50% {
+        opacity: 0.23;
+        transform: scale(1.08);
+    }
+}
+
+@keyframes particle-float {
+    0%,
+    100% {
+        transform: translateY(0);
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: translateY(-10px);
+        opacity: 1;
+    }
+}
+
+/* =========================================
+BOTÃO PRINCIPAL
+========================================= */
 
 .btn {
     display: inline-flex;
@@ -374,6 +750,8 @@ SEÇÕES GERAIS
 .section-description {
     color: var(--text-muted);
     margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 /* =========================================
@@ -453,7 +831,7 @@ HABILIDADES
 .skill-card p {
     color: var(--text-muted);
 
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.8;
 }
 
@@ -540,7 +918,7 @@ PROJETOS
 
     color: var(--text-muted);
 
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.8;
 }
 
@@ -610,7 +988,7 @@ IDENTIDADE DOS PROJETOS
     border: 1px solid rgba(139, 92, 246, 0.25);
     border-radius: 20px;
 
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     text-align: center;
 }
@@ -679,7 +1057,7 @@ IDENTIDADE DOS PROJETOS
 
     color: var(--text-secondary);
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
 }
 
@@ -724,7 +1102,7 @@ LINKS DOS PROJETOS
 
     text-decoration: none;
 
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     text-align: center;
 
@@ -771,6 +1149,9 @@ CONTATO
     color: var(--text-secondary);
 
     margin: 0 auto 28px;
+
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 .contact-info {
@@ -789,6 +1170,7 @@ CONTATO
     gap: 30px;
 
     min-width: 160px;
+    min-height: 46px;
 
     padding: 13px 18px;
 
@@ -800,7 +1182,7 @@ CONTATO
     color: var(--text-primary);
     text-decoration: none;
 
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
 
     transition:
@@ -850,14 +1232,14 @@ RODAPÉ
 }
 
 .footer p {
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .footer .copyright {
     margin-top: 15px;
 
     color: var(--text-muted);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 /* =========================================
@@ -868,6 +1250,15 @@ TABLETS E TELAS INTERMEDIÁRIAS
     .project-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1.1fr) minmax(250px, 0.9fr);
+        gap: 20px;
+    }
+
+    .sphere-scene {
+        max-width: 340px;
     }
 }
 
@@ -897,16 +1288,24 @@ TABLETS E TELAS INTERMEDIÁRIAS
     .skill-card {
         padding: 22px;
     }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr) minmax(220px, 0.8fr);
+    }
+
+    .sphere-scene {
+        max-width: 300px;
+    }
 }
 
 /* =========================================
-CELULARES
+CELULARES E TELAS MENORES
 ========================================= */
 
 @media (max-width: 768px) {
     .header {
         min-height: auto;
-        padding: 22px 6% 65px;
+        padding: 22px 6% 55px;
     }
 
     .navbar {
@@ -923,15 +1322,35 @@ CELULARES
     }
 
     .nav-links a {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .hero {
-        margin-top: 75px;
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        margin-top: 65px;
+    }
+
+    .hero-content {
+        max-width: 650px;
+    }
+
+    .hero-visual {
+        max-width: 390px;
+        margin: 0 auto;
+    }
+
+    .sphere-scene {
+        width: min(82vw, 340px);
+    }
+
+    .visual-caption {
+        margin-top: 0;
     }
 
     .hero h2 {
-        font-size: 21px;
+        font-size: 23px;
     }
 
     .section {
@@ -965,7 +1384,8 @@ TELAS PEQUENAS
     }
 
     .hero {
-        margin-top: 65px;
+        margin-top: 55px;
+        gap: 25px;
     }
 
     .hero h1 {
@@ -973,11 +1393,24 @@ TELAS PEQUENAS
     }
 
     .hero h2 {
-        font-size: 19px;
+        font-size: 21px;
     }
 
     .hero p:not(.tag) {
-        font-size: 14px;
+        font-size: 16px;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .sphere-scene {
+        width: min(86vw, 310px);
+    }
+
+    .visual-caption {
+        font-size: 11px;
+        letter-spacing: 2px;
     }
 
     .section {
@@ -989,11 +1422,15 @@ TELAS PEQUENAS
     }
 
     .sobre p {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .project-card {
         padding: 24px;
+    }
+
+    .project-card p {
+        font-size: 16px;
     }
 
     .orbit-brand,
@@ -1016,7 +1453,7 @@ TELAS PEQUENAS
 }
 
 /* =========================================
-ACESSIBILIDADE
+ACESSIBILIDADE E MOVIMENTO REDUZIDO
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
