@@ -356,8 +356,6 @@ ESFERA FUTURISTA
     isolation: isolate;
 }
 
-/* LUMINOSIDADE AO REDOR DA ESFERA */
-
 .sphere-glow {
     position: absolute;
 
@@ -373,8 +371,6 @@ ESFERA FUTURISTA
 
     animation: sphere-pulse 5s ease-in-out infinite;
 }
-
-/* NÚCLEO CENTRAL */
 
 .sphere-core {
     position: relative;
@@ -403,8 +399,6 @@ ESFERA FUTURISTA
         inset 10px 8px 20px rgba(196, 167, 255, 0.24);
 }
 
-/* REFLEXO DA ESFERA */
-
 .sphere-highlight {
     position: absolute;
 
@@ -423,8 +417,6 @@ ESFERA FUTURISTA
 
     transform: rotate(-35deg);
 }
-
-/* TEXTURA INTERNA */
 
 .sphere-grid {
     position: absolute;
@@ -845,12 +837,12 @@ PROJETOS
 
 .project-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
 
     align-items: stretch;
     gap: 24px;
 
-    max-width: 1200px;
+    max-width: 850px;
     margin: 0 auto;
 
     text-align: left;
@@ -867,7 +859,7 @@ PROJETOS
 
     background: var(--bg-card);
 
-    padding: 30px;
+    padding: 36px;
 
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
@@ -907,7 +899,7 @@ PROJETOS
 .project-card h3 {
     color: var(--text-primary);
 
-    font-size: 20px;
+    font-size: 22px;
     line-height: 1.4;
 
     margin-bottom: 15px;
@@ -942,12 +934,12 @@ PROJETOS
 
     border-radius: 6px;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
 }
 
 /* =========================================
-IDENTIDADE DOS PROJETOS
+IDENTIDADE DO DEVLAB
 ========================================= */
 
 .project-featured {
@@ -988,66 +980,54 @@ IDENTIDADE DOS PROJETOS
     border: 1px solid rgba(139, 92, 246, 0.25);
     border-radius: 20px;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
     text-align: center;
 }
 
-.orbit-brand,
-.devlab-brand,
-.texto-brand,
-.palette-brand,
-.convert-brand,
-.focus-brand {
+.devlab-brand {
     display: flex;
     align-items: center;
     gap: 12px;
 
-    margin-bottom: 18px;
+    margin-bottom: 22px;
 
     color: var(--text-primary);
 
-    font-size: 25px;
+    font-size: 28px;
     font-weight: 800;
     letter-spacing: 3px;
 }
 
-.orbit-symbol,
-.devlab-symbol,
-.texto-symbol,
-.palette-symbol,
-.convert-symbol,
-.focus-symbol {
+.devlab-symbol {
     display: flex;
     justify-content: center;
     align-items: center;
 
-    width: 43px;
-    height: 43px;
+    width: 48px;
+    height: 48px;
 
     background: var(--primary-strong);
     color: #ffffff;
 
     border-radius: 11px;
 
-    font-size: 24px;
+    font-size: 25px;
     letter-spacing: 0;
 }
 
-/* Todos os identificadores seguem a paleta padrão. */
-
-/* RODAPÉ DOS CARTÕES */
+/* RODAPÉ DO CARTÃO */
 
 .project-footer {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 15px;
+    gap: 18px;
 
     border-top: 1px solid var(--border-color);
 
     margin-top: auto;
-    padding-top: 18px;
+    padding-top: 20px;
 }
 
 .project-complete {
@@ -1057,7 +1037,7 @@ IDENTIDADE DOS PROJETOS
 
     color: var(--text-secondary);
 
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
 }
 
@@ -1072,7 +1052,7 @@ IDENTIDADE DOS PROJETOS
 }
 
 /* =========================================
-LINKS DOS PROJETOS
+LINK DO DEVLAB
 ========================================= */
 
 .project-actions {
@@ -1091,8 +1071,8 @@ LINKS DOS PROJETOS
 
     width: 100%;
 
-    min-height: 44px;
-    padding: 11px 18px;
+    min-height: 48px;
+    padding: 12px 18px;
 
     background: var(--primary-strong);
     color: #ffffff;
@@ -1102,7 +1082,7 @@ LINKS DOS PROJETOS
 
     text-decoration: none;
 
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
     text-align: center;
 
@@ -1120,19 +1100,7 @@ LINKS DOS PROJETOS
 }
 
 .project-link span {
-    font-size: 17px;
-}
-
-.project-link-secondary {
-    background: transparent;
-    color: var(--text-primary);
-    border-color: var(--border-color);
-}
-
-.project-link-secondary:hover {
-    background: var(--primary-soft);
-    color: var(--primary);
-    border-color: var(--primary);
+    font-size: 18px;
 }
 
 /* =========================================
@@ -1247,11 +1215,6 @@ TABLETS E TELAS INTERMEDIÁRIAS
 ========================================= */
 
 @media (max-width: 1100px) {
-    .project-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-    }
-
     .hero {
         grid-template-columns: minmax(0, 1.1fr) minmax(250px, 0.9fr);
         gap: 20px;
@@ -1275,10 +1238,6 @@ TABLETS E TELAS INTERMEDIÁRIAS
 
     .navbar {
         justify-content: space-between;
-    }
-
-    .project-container {
-        gap: 18px;
     }
 
     .skills-container {
@@ -1358,8 +1317,7 @@ CELULARES E TELAS MENORES
     }
 
     .project-container {
-        grid-template-columns: 1fr;
-        max-width: 520px;
+        max-width: 600px;
     }
 
     .skills-container {
@@ -1429,17 +1387,22 @@ TELAS PEQUENAS
         padding: 24px;
     }
 
+    .project-card h3 {
+        font-size: 20px;
+    }
+
     .project-card p {
         font-size: 16px;
     }
 
-    .orbit-brand,
-    .devlab-brand,
-    .texto-brand,
-    .palette-brand,
-    .convert-brand,
-    .focus-brand {
-        font-size: 22px;
+    .devlab-brand {
+        font-size: 23px;
+    }
+
+    .devlab-symbol {
+        width: 43px;
+        height: 43px;
+        font-size: 23px;
     }
 
     .contact-info {
