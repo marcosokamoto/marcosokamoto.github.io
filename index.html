@@ -1,783 +1,360 @@
+
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta
+        name="description"
+        content="Portfólio de Marcos Okamoto. Conheça sua trajetória, habilidades e o DEVLAB, laboratório que reúne suas aplicações e projetos digitais."
+    >
+
     <meta name="theme-color" content="#0b0d12">
-    <meta name="description" content="DEVLAB — Laboratório independente de desenvolvimento digital. Conheça dez aplicações, ferramentas e experimentos criados para transformar ideias em experiências úteis.">
 
-    <title>DEVLAB | Laboratório de Desenvolvimento Digital</title>
+    <title>Marcos Okamoto | Portfólio</title>
 
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/style.css">
-
-    <script src="js/theme.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js" defer></script>
 </head>
+
 <body>
 
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <a href="#conteudo" class="skip-link">
+        Pular para o conteúdo
+    </a>
 
-    <header class="site-header">
-        <div class="header-inner container">
+    <!-- CABEÇALHO -->
+    <header class="header" id="inicio">
 
-            <a class="brand" href="#inicio" aria-label="DEVLAB — Página inicial">
-                <span class="brand-symbol" aria-hidden="true">D<span>.</span></span>
-                <span class="brand-name">DEVLAB</span>
+        <nav class="navbar" aria-label="Navegação principal">
+
+            <a
+                href="#inicio"
+                class="logo"
+                aria-label="Marcos Okamoto - Página inicial"
+            >
+                <span class="logo-icon" aria-hidden="true">&lt;/&gt;</span>
+                <span>Marcos Okamoto</span>
             </a>
 
-            <nav class="desktop-nav" aria-label="Navegação principal">
-                <a href="#projetos">Projetos</a>
-                <a href="#tecnologias">Tecnologias</a>
-                <a href="#sobre">Laboratório</a>
-                <a href="#contato">Contato</a>
-            </nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
 
-            <div class="header-actions">
-                <button
-                    class="theme-toggle"
-                    id="theme-toggle"
-                    type="button"
-                    aria-label="Ativar tema claro"
-                    title="Ativar tema claro"
-                    aria-pressed="true"
-                >
-                    <span class="theme-icon" aria-hidden="true">☀</span>
-                </button>
+            <button
+                class="theme-toggle"
+                id="theme-toggle"
+                type="button"
+                aria-label="Ativar tema claro"
+                aria-pressed="true"
+                title="Ativar tema claro"
+            >
+                <span class="theme-icon" aria-hidden="true">☀</span>
+            </button>
 
-                <details class="mobile-menu">
-                    <summary aria-label="Abrir menu de navegação">
-                        <span class="menu-icon" aria-hidden="true"></span>
-                    </summary>
+        </nav>
 
-                    <nav class="mobile-nav" aria-label="Navegação para dispositivos móveis">
-                        <a href="#projetos">Projetos</a>
-                        <a href="#tecnologias">Tecnologias</a>
-                        <a href="#sobre">Laboratório</a>
-                        <a href="#contato">Contato</a>
-                    </nav>
-                </details>
+        <!-- APRESENTAÇÃO -->
+        <div class="hero">
+
+            <div class="hero-content">
+
+                <p class="tag">OLÁ, SEJA BEM-VINDO(A)!</p>
+
+                <h1>Eu sou <span>Marcos</span></h1>
+
+                <h2>Desenvolvedor Web</h2>
+
+                <p>
+                    Gosto de tecnologia, criação e desenvolvimento
+                    de soluções digitais. Estou construindo minha
+                    trajetória por meio de estudos, prática e
+                    projetos próprios.
+                </p>
+
+                <a href="#projetos" class="btn">
+                    Conheça meus projetos
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+
+            <!-- ESFERA FUTURISTA -->
+            <div
+                class="hero-visual"
+                role="img"
+                aria-label="Representação abstrata de criatividade, tecnologia e conexões digitais"
+            >
+
+                <div class="sphere-scene" aria-hidden="true">
+
+                    <div class="sphere-glow"></div>
+
+                    <div class="orbit orbit-one">
+                        <span class="orbit-point"></span>
+                    </div>
+
+                    <div class="orbit orbit-two">
+                        <span class="orbit-point"></span>
+                    </div>
+
+                    <div class="orbit orbit-three">
+                        <span class="orbit-point"></span>
+                    </div>
+
+                    <div class="sphere-core">
+                        <div class="sphere-highlight"></div>
+                        <div class="sphere-grid"></div>
+                    </div>
+
+                    <span class="sphere-particle particle-one"></span>
+                    <span class="sphere-particle particle-two"></span>
+                    <span class="sphere-particle particle-three"></span>
+                    <span class="sphere-particle particle-four"></span>
+
+                </div>
+
+                <span class="visual-caption" aria-hidden="true">
+                    IDEIAS EM MOVIMENTO
+                </span>
+
             </div>
 
         </div>
+
     </header>
 
     <main id="conteudo">
 
-        <!-- Abertura -->
-        <section class="hero container" id="inicio">
+        <!-- SOBRE MIM -->
+        <section id="sobre" class="section sobre">
 
-            <div class="hero-main">
-                <div class="hero-kicker">
-                    <span class="status-dot" aria-hidden="true"></span>
-                    LABORATÓRIO INDEPENDENTE
-                    <span class="hero-index">01 / 05</span>
-                </div>
+            <div class="section-heading">
+                <span class="section-tag">MINHA TRAJETÓRIA</span>
+                <h2>Sobre mim</h2>
+                <div class="section-line" aria-hidden="true"></div>
+            </div>
 
-                <h1>
-                    Ideias em
-                    <span class="heading-outline">movimento.</span>
-                    <span class="heading-accent">Soluções em construção.</span>
-                </h1>
+            <div class="about-content">
 
-                <p class="hero-description">
-                    Um espaço independente para criar, experimentar e desenvolver
-                    aplicações digitais que tornam tarefas e ideias mais simples.
+                <p>
+                    Sou uma pessoa curiosa, que gosta de aprender,
+                    explorar novas ideias e entender como as coisas
+                    funcionam. Tenho interesse pela tecnologia e
+                    pelo desenvolvimento web, áreas nas quais venho
+                    aprimorando meus conhecimentos.
                 </p>
 
-                <div class="hero-actions">
-                    <a class="button button-primary" href="#projetos">
-                        Explorar aplicações
-                        <span aria-hidden="true">↗</span>
-                    </a>
+                <p>
+                    Minha trajetória está em constante construção.
+                    Busco transformar o aprendizado em prática,
+                    desenvolver projetos próprios e melhorar
+                    continuamente minhas habilidades. Acredito
+                    que cada experiência representa uma nova
+                    oportunidade de evolução.
+                </p>
 
-                    <a class="text-link" href="#sobre">
-                        Conhecer o laboratório
-                        <span aria-hidden="true">↓</span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Elemento geométrico decorativo -->
-            <div class="hero-visual" aria-hidden="true">
-                <div class="visual-topline">
-                    <span>DEVLAB / ESTRUTURA DIGITAL</span>
-                    <span>V. 01.0</span>
-                </div>
-
-                <div class="geometry-stage">
-                    <div class="geometry-grid"></div>
-
-                    <div class="geometry-object">
-                        <div class="geometry-plane plane-back"></div>
-                        <div class="geometry-plane plane-left"></div>
-                        <div class="geometry-plane plane-right"></div>
-                        <div class="geometry-plane plane-top"></div>
-                        <div class="geometry-plane plane-bottom"></div>
-
-                        <div class="geometry-frame frame-outer"></div>
-                        <div class="geometry-frame frame-inner"></div>
-
-                        <div class="geometry-node node-top"></div>
-                        <div class="geometry-node node-left"></div>
-                        <div class="geometry-node node-right"></div>
-                        <div class="geometry-node node-bottom"></div>
-
-                        <div class="geometry-center">
-                            <span>&lt;/&gt;</span>
-                        </div>
-                    </div>
-
-                    <span class="geometry-coordinate coordinate-one">01</span>
-                    <span class="geometry-coordinate coordinate-two">02</span>
-                    <span class="geometry-coordinate coordinate-three">03</span>
-                </div>
-
-                <div class="visual-bottomline">
-                    <span>IDEIA → EXPERIMENTO → APLICAÇÃO</span>
-                    <span class="visual-coordinate">ESTRUTURA / 001</span>
-                </div>
-            </div>
-
-            <div class="hero-bottom">
-                <span>DESENVOLVIMENTO DIGITAL</span>
-                <span class="hero-bottom-line"></span>
-                <span>HTML · CSS · JAVASCRIPT</span>
             </div>
 
         </section>
 
-        <!-- Projetos -->
-        <section class="projects-section section" id="projetos">
-            <div class="container">
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="section habilidades">
 
-                <div class="section-topline">
-                    <span class="section-index">01 — CATÁLOGO</span>
-                    <span class="section-note">APLICAÇÕES PUBLICADAS</span>
-                </div>
+            <div class="section-heading">
+                <span class="section-tag">MEUS CONHECIMENTOS</span>
 
-                <div class="projects-intro">
-                    <h2>
-                        Projetos que<br>
-                        <span>saíram do papel.</span>
-                    </h2>
+                <h2>Habilidades</h2>
+
+                <div class="section-line" aria-hidden="true"></div>
+
+                <p class="section-description">
+                    Tecnologias e conhecimentos que utilizo
+                    nos meus estudos e projetos.
+                </p>
+            </div>
+
+            <div class="skills-container">
+
+                <article class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>
+                        Estruturação de páginas com elementos
+                        semânticos e organização do conteúdo.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>
+                        Criação de estilos, organização visual
+                        e desenvolvimento de páginas adaptáveis.
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>
+                        Lógica de programação e criação de
+                        funcionalidades para aplicações web.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="projetos" class="section projetos">
+
+            <div class="section-heading">
+                <span class="section-tag">MEU ESPAÇO DE CRIAÇÃO</span>
+
+                <h2>Projetos</h2>
+
+                <div class="section-line" aria-hidden="true"></div>
+
+                <p class="section-description">
+                    Reúno minhas aplicações e experiências de
+                    desenvolvimento em um único espaço. Conheça
+                    o laboratório e escolha o projeto que deseja explorar.
+                </p>
+            </div>
+
+            <div class="project-container">
+
+                <!-- DEVLAB -->
+                <article class="project-card project-featured">
+
+                    <div class="project-featured-top">
+                        <span class="project-number" aria-hidden="true">01</span>
+                        <span class="project-status">Catálogo de aplicações</span>
+                    </div>
+
+                    <div class="devlab-brand">
+                        <span class="devlab-symbol" aria-hidden="true">&lt;/&gt;</span>
+                        <span>DEVLAB</span>
+                    </div>
+
+                    <h3>Laboratório de desenvolvimento</h3>
 
                     <p>
-                        Cada aplicação nasce de uma ideia, passa por experimentação
-                        e ganha forma como uma ferramenta digital independente.
-                    </p>
-                </div>
-
-                <div class="project-list">
-
-                    <!-- 01 — ORBIT -->
-                    <article class="project-row project-featured">
-                        <div class="project-number">01</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>ORGANIZAÇÃO E PRODUTIVIDADE</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>ORBIT</h3>
-
-                            <p>
-                                Um espaço para organizar tarefas, projetos, hábitos
-                                e objetivos em uma única experiência.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Planejamento</span>
-                                <span>Organização</span>
-                                <span>Produtividade</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/orbit/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação ORBIT">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/orbit"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do ORBIT no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 02 — TEXTO -->
-                    <article class="project-row">
-                        <div class="project-number">02</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>FERRAMENTA DE TEXTO</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>TEXTO</h3>
-
-                            <p>
-                                Uma ferramenta para editar, organizar e transformar
-                                textos de maneira prática.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Edição</span>
-                                <span>Texto</span>
-                                <span>Utilidade</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/texto/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação TEXTO">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/texto"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do TEXTO no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 03 — PALETTE -->
-                    <article class="project-row">
-                        <div class="project-number">03</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>CORES E DESIGN</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>PALETTE</h3>
-
-                            <p>
-                                Um ambiente para gerar paletas, explorar combinações
-                                e consultar relações de contraste.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Cores</span>
-                                <span>Design</span>
-                                <span>Contraste</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/palette/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação PALETTE">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/palette"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do PALETTE no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 04 — CONVERT -->
-                    <article class="project-row">
-                        <div class="project-number">04</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>CONVERSÃO DE UNIDADES</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>CONVERT</h3>
-
-                            <p>
-                                Um conversor para realizar transformações entre
-                                diferentes unidades de medida.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Conversão</span>
-                                <span>Cálculos</span>
-                                <span>Utilidade</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/convert/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação CONVERT">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/convert"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do CONVERT no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 05 — FOCUS -->
-                    <article class="project-row">
-                        <div class="project-number">05</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>FOCO E ROTINA</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>FOCUS</h3>
-
-                            <p>
-                                Uma ferramenta para acompanhar períodos de foco,
-                                pausas e progresso ao longo da rotina.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Foco</span>
-                                <span>Tempo</span>
-                                <span>Rotina</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/focus/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação FOCUS">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/focus"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do FOCUS no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 06 — COLOR -->
-                    <article class="project-row">
-                        <div class="project-number">06</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>CORES E FERRAMENTAS</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>COLOR</h3>
-
-                            <p>
-                                Uma aplicação dedicada ao trabalho com cores,
-                                oferecendo recursos práticos para explorar e utilizar
-                                diferentes possibilidades cromáticas.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Cores</span>
-                                <span>Ferramentas</span>
-                                <span>Design</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/color/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação COLOR">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/color"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do COLOR no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 07 — DATE -->
-                    <article class="project-row">
-                        <div class="project-number">07</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>DATAS E TEMPO</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>DATE</h3>
-
-                            <p>
-                                Uma ferramenta voltada para trabalhar com datas,
-                                períodos e informações relacionadas ao tempo.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Datas</span>
-                                <span>Tempo</span>
-                                <span>Utilidade</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/date/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação DATE">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/date"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do DATE no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 08 — READLY -->
-                    <article class="project-row">
-                        <div class="project-number">08</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>LEITURA E ORGANIZAÇÃO</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>READLY</h3>
-
-                            <p>
-                                Uma aplicação dedicada à experiência de leitura,
-                                com recursos para facilitar o acesso e a organização
-                                de conteúdos.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Leitura</span>
-                                <span>Organização</span>
-                                <span>Conteúdo</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/readly/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação READLY">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/readly"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do READLY no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 09 — SECURE -->
-                    <article class="project-row">
-                        <div class="project-number">09</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>SEGURANÇA DIGITAL</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>SECURE</h3>
-
-                            <p>
-                                Uma ferramenta voltada para segurança digital,
-                                reunindo recursos úteis para apoiar tarefas
-                                relacionadas à proteção de informações.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Segurança</span>
-                                <span>Privacidade</span>
-                                <span>Proteção</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/secure/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação SECURE">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/secure"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do SECURE no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- 10 — HABIT -->
-                    <article class="project-row">
-                        <div class="project-number">10</div>
-
-                        <div class="project-main">
-                            <div class="project-meta">
-                                <span>HÁBITOS E PRODUTIVIDADE</span>
-                                <span class="project-status">
-                                    <span class="status-dot" aria-hidden="true"></span>
-                                    PUBLICADO
-                                </span>
-                            </div>
-
-                            <h3>HABIT</h3>
-
-                            <p>
-                                Uma ferramenta para acompanhar hábitos, registrar
-                                atividades e visualizar o progresso diário.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>Hábitos</span>
-                                <span>Consistência</span>
-                                <span>Rotina</span>
-                            </div>
-                        </div>
-
-                        <div class="project-actions">
-                            <a href="https://marcosokamoto.github.io/habit/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Acessar aplicação HABIT">
-                                Acessar aplicação <span aria-hidden="true">↗</span>
-                            </a>
-
-                            <a href="https://github.com/marcosokamoto/habit"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Ver código-fonte do HABIT no GitHub">
-                                Código-fonte <span aria-hidden="true">↗</span>
-                            </a>
-                        </div>
-                    </article>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Tecnologias -->
-        <section class="technology-section section" id="tecnologias">
-            <div class="container technology-layout">
-
-                <div class="technology-heading">
-                    <span class="section-index">02 — FERRAMENTAS</span>
-                    <h2>
-                        Simples na<br>
-                        <span>tecnologia.</span>
-                    </h2>
-                </div>
-
-                <div class="technology-content">
-                    <p>
-                        A base de desenvolvimento é intencionalmente enxuta.
-                        O foco está em construir experiências funcionais,
-                        acessíveis e responsivas, sem complexidade desnecessária.
+                        Um espaço dedicado à apresentação de aplicações
+                        e ferramentas digitais desenvolvidas por mim.
+                        O DEVLAB reúne os projetos independentes em
+                        um catálogo organizado, permitindo explorar
+                        cada solução e conhecer diferentes ideias,
+                        funcionalidades e experiências.
                     </p>
 
-                    <div class="technology-list">
-                        <div class="technology-item">
-                            <span class="technology-symbol">01</span>
-                            <span class="technology-name">HTML5</span>
-                            <span class="technology-description">Estrutura</span>
-                        </div>
-
-                        <div class="technology-item">
-                            <span class="technology-symbol">02</span>
-                            <span class="technology-name">CSS3</span>
-                            <span class="technology-description">Apresentação</span>
-                        </div>
-
-                        <div class="technology-item">
-                            <span class="technology-symbol">03</span>
-                            <span class="technology-name">JavaScript</span>
-                            <span class="technology-description">Interatividade</span>
-                        </div>
+                    <div class="tech-tags" aria-label="Tecnologias utilizadas">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
                     </div>
 
-                    <span class="technology-footnote">
-                        TECNOLOGIAS WEB · DESENVOLVIMENTO INDEPENDENTE
-                    </span>
-                </div>
+                    <div class="project-footer">
+
+                        <span class="project-complete">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Projeto publicado
+                        </span>
+
+                        <div class="project-actions">
+                            <a
+                                href="https://marcosokamoto.github.io/devlab/"
+                                class="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Conhecer o DEVLAB e explorar suas aplicações, abre em nova aba"
+                            >
+                                Conhecer o DEVLAB
+                                <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </article>
 
             </div>
+
         </section>
 
-        <!-- Sobre -->
-        <section class="about-section section" id="sobre">
-            <div class="container">
+        <!-- CONTATO -->
+        <section id="contato" class="section contato">
 
-                <div class="section-topline">
-                    <span class="section-index">03 — MANIFESTO</span>
-                    <span class="section-note">SOBRE O DEVLAB</span>
-                </div>
+            <div class="section-heading">
+                <span class="section-tag">CANAIS DE CONTATO</span>
 
-                <div class="about-layout">
+                <h2>Vamos conversar?</h2>
 
-                    <div class="about-statement">
-                        <span class="about-mark" aria-hidden="true">&lt;/&gt;</span>
+                <div class="section-line" aria-hidden="true"></div>
+            </div>
 
-                        <h2>
-                            Construir.<br>
-                            Testar.<br>
-                            <span>Aprender.</span>
-                        </h2>
-                    </div>
+            <p class="contact-description">
+                Você pode acompanhar meus projetos e conhecer
+                um pouco mais do meu trabalho pelos canais abaixo.
+            </p>
 
-                    <div class="about-copy">
-                        <p class="about-lead">
-                            O DEVLAB é um laboratório independente de desenvolvimento digital.
-                        </p>
+            <div class="contact-info">
 
-                        <p>
-                            Um espaço dedicado ao aprendizado, à experimentação
-                            e à criação de produtos digitais. Cada projeto é uma
-                            oportunidade de explorar possibilidades, resolver
-                            problemas e transformar conhecimento em aplicações reais.
-                        </p>
+                <a
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link"
+                    aria-label="Acessar o LinkedIn, abre em nova aba"
+                >
+                    <span>LinkedIn</span>
+                    <span aria-hidden="true">↗</span>
+                </a>
 
-                        <p>
-                            Não se trata de produzir por produzir. A proposta é
-                            desenvolver soluções objetivas, com atenção à utilidade,
-                            à experiência de uso e à simplicidade.
-                        </p>
+                <a
+                    href="https://github.com/marcosokamoto"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link"
+                    aria-label="Acessar meu GitHub, abre em nova aba"
+                >
+                    <span>GitHub</span>
+                    <span aria-hidden="true">↗</span>
+                </a>
 
-                        <span class="about-signature">UM PROJETO EM CONSTANTE EVOLUÇÃO.</span>
-                    </div>
-
-                </div>
+                <a
+                    href="https://dev.to/marcosdevx"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link"
+                    aria-label="Acessar meu perfil no Dev.to, abre em nova aba"
+                >
+                    <span>Dev.to</span>
+                    <span aria-hidden="true">↗</span>
+                </a>
 
             </div>
-        </section>
 
-        <!-- Contato -->
-        <section class="contact-section section" id="contato">
-            <div class="container">
-
-                <div class="section-topline">
-                    <span class="section-index">04 — CONEXÕES</span>
-                    <span class="section-note">CONTATO E COMUNIDADE</span>
-                </div>
-
-                <div class="contact-layout">
-                    <div class="contact-heading">
-                        <span class="contact-overline">IDEIAS TAMBÉM CRESCEM EM CONJUNTO.</span>
-
-                        <h2>
-                            Vamos<br>
-                            <span>conversar?</span>
-                        </h2>
-
-                        <p>
-                            Acompanhe os projetos, explore os códigos
-                            e conheça outros espaços de desenvolvimento.
-                        </p>
-                    </div>
-
-                    <div class="contact-links">
-                        <a href="https://github.com/marcosokamoto"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            <span class="contact-link-label">CÓDIGO E PROJETOS</span>
-                            <span class="contact-link-name">GitHub</span>
-                            <span class="contact-arrow" aria-hidden="true">↗</span>
-                        </a>
-
-                        <a href="https://dev.to/marcosdevx"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            <span class="contact-link-label">ARTIGOS E APRENDIZADO</span>
-                            <span class="contact-link-name">Dev.to</span>
-                            <span class="contact-arrow" aria-hidden="true">↗</span>
-                        </a>
-
-                        <a href="https://www.linkedin.com/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            <span class="contact-link-label">REDE PROFISSIONAL</span>
-                            <span class="contact-link-name">LinkedIn</span>
-                            <span class="contact-arrow" aria-hidden="true">↗</span>
-                        </a>
-                    </div>
-                </div>
-
-            </div>
         </section>
 
     </main>
 
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <a class="footer-brand" href="#inicio">DEVLAB<span>.</span></a>
+    <!-- RODAPÉ -->
+    <footer class="footer">
 
-            <span class="footer-description">
-                LABORATÓRIO INDEPENDENTE DE DESENVOLVIMENTO DIGITAL
-            </span>
+        <a href="#inicio" class="footer-logo">
+            MARCOS OKAMOTO
+        </a>
 
-            <span class="footer-copy">DEVLAB © 2026</span>
-        </div>
+        <p>Aprender. Criar. Evoluir.</p>
+
+        <p class="copyright">
+            © 2026 Marcos Okamoto. Todos os direitos reservados.
+        </p>
+
     </footer>
 
 </body>
