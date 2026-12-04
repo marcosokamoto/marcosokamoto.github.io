@@ -1,31 +1,35 @@
 
 /* =========================================
-IDENTIDADE VISUAL - PORTFÓLIO
+IDENTIDADE VISUAL - PORTFÓLIO / DEVLAB
 ========================================= */
 
 :root {
     color-scheme: dark;
 
-    --primary: #c4a7ff;
-    --primary-strong: #7041c7;
-    --primary-hover: #6033b3;
-    --primary-soft: rgba(139, 92, 246, 0.14);
-    --secondary: #38bdf8;
+    --primary: #65d6c4;
+    --primary-strong: #32b8a5;
+    --primary-hover: #65d6c4;
+    --primary-soft: rgba(101, 214, 196, 0.12);
+    --secondary: #65d6c4;
 
-    --bg-primary: #0b0d12;
-    --bg-secondary: #11141c;
-    --bg-tertiary: #171b25;
-    --bg-card: #131722;
-    --bg-hover: #1c2230;
+    --bg-primary: #0b1014;
+    --bg-secondary: #111a20;
+    --bg-tertiary: #17232b;
+    --bg-card: #17232b;
+    --bg-hover: #1d2b34;
 
-    --border-color: #303747;
+    --border-color: #2a3942;
+    --border-strong: #40535d;
 
-    --text-primary: #f1f3f9;
-    --text-secondary: #c0c6d4;
-    --text-muted: #aeb6c7;
+    --text-primary: #f1f5f7;
+    --text-secondary: #c0cbd1;
+    --text-muted: #9aaab3;
 
-    --header-bg: #0b0d12;
-    --button-text: #ffffff;
+    --header-bg: rgba(11, 16, 20, 0.96);
+
+    --button-bg: #32b8a5;
+    --button-hover: #65d6c4;
+    --button-text: #071411;
 
     --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.20);
 
@@ -43,27 +47,32 @@ TEMA CLARO
 html[data-theme="light"] {
     color-scheme: light;
 
-    --primary: #6336b5;
-    --primary-strong: #6336b5;
-    --primary-hover: #512a9b;
-    --primary-soft: rgba(99, 54, 181, 0.09);
+    --primary: #087f70;
+    --primary-strong: #087f70;
+    --primary-hover: #066b5e;
+    --primary-soft: rgba(8, 127, 112, 0.09);
+    --secondary: #087f70;
 
-    --bg-primary: #f4f5f9;
+    --bg-primary: #f5f7f8;
     --bg-secondary: #ffffff;
-    --bg-tertiary: #eceef5;
+    --bg-tertiary: #e7efef;
     --bg-card: #ffffff;
-    --bg-hover: #eceaf7;
+    --bg-hover: #e7efef;
 
-    --border-color: #d8dce7;
+    --border-color: #d5dfe2;
+    --border-strong: #b9c9ce;
 
-    --text-primary: #171b25;
-    --text-secondary: #454b5b;
-    --text-muted: #555d6e;
+    --text-primary: #182329;
+    --text-secondary: #394950;
+    --text-muted: #52646d;
 
-    --header-bg: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.96);
+
+    --button-bg: #087f70;
+    --button-hover: #066b5e;
     --button-text: #ffffff;
 
-    --shadow-card: 0 8px 30px rgba(20, 25, 40, 0.07);
+    --shadow-card: 0 8px 30px rgba(20, 35, 40, 0.07);
 }
 
 /* =========================================
@@ -120,8 +129,8 @@ button {
 
     padding: 12px 18px;
 
-    background: var(--primary-strong);
-    color: #ffffff;
+    background: var(--button-bg);
+    color: var(--button-text);
 
     border-radius: var(--radius-sm);
     text-decoration: none;
@@ -192,7 +201,7 @@ CABEÇALHO
 }
 
 .logo:hover .logo-icon {
-    color: var(--secondary);
+    color: var(--primary-hover);
     transform: translateY(-2px);
 }
 
@@ -385,18 +394,18 @@ ESFERA FUTURISTA
     background:
         radial-gradient(
             circle at 30% 25%,
-            var(--primary) 0%,
-            #8b5cf6 18%,
+            #b4f4e9 0%,
+            var(--primary) 18%,
             var(--primary-strong) 43%,
-            #512a9b 70%,
+            #087f70 70%,
             var(--bg-primary) 100%
         );
 
     box-shadow:
-        0 0 28px rgba(139, 92, 246, 0.28),
-        0 0 75px rgba(112, 65, 199, 0.22),
-        inset -18px -18px 30px rgba(11, 13, 18, 0.48),
-        inset 10px 8px 20px rgba(196, 167, 255, 0.24);
+        0 0 28px rgba(101, 214, 196, 0.28),
+        0 0 75px rgba(50, 184, 165, 0.22),
+        inset -18px -18px 30px rgba(7, 20, 17, 0.48),
+        inset 10px 8px 20px rgba(180, 244, 233, 0.24);
 }
 
 .sphere-highlight {
@@ -410,7 +419,7 @@ ESFERA FUTURISTA
 
     border-radius: 50%;
 
-    background: var(--primary);
+    background: #b4f4e9;
     opacity: 0.45;
 
     filter: blur(12px);
@@ -429,14 +438,14 @@ ESFERA FUTURISTA
             0deg,
             transparent 0,
             transparent 17px,
-            rgba(196, 167, 255, 0.13) 18px,
+            rgba(180, 244, 233, 0.13) 18px,
             transparent 19px
         ),
         repeating-linear-gradient(
             90deg,
             transparent 0,
             transparent 17px,
-            rgba(56, 189, 248, 0.10) 18px,
+            rgba(101, 214, 196, 0.10) 18px,
             transparent 19px
         );
 
@@ -453,7 +462,7 @@ ESFERA FUTURISTA
     top: 50%;
     left: 50%;
 
-    border: 1px solid rgba(196, 167, 255, 0.48);
+    border: 1px solid rgba(101, 214, 196, 0.48);
     border-radius: 50%;
 
     pointer-events: none;
@@ -472,7 +481,7 @@ ESFERA FUTURISTA
     width: 88%;
     height: 45%;
 
-    border-color: rgba(56, 189, 248, 0.55);
+    border-color: rgba(138, 228, 214, 0.55);
 
     transform: translate(-50%, -50%) rotate(55deg);
 
@@ -483,7 +492,7 @@ ESFERA FUTURISTA
     width: 68%;
     height: 90%;
 
-    border-color: rgba(139, 92, 246, 0.35);
+    border-color: rgba(50, 184, 165, 0.35);
 
     transform: translate(-50%, -50%) rotate(65deg);
 
@@ -507,7 +516,7 @@ ESFERA FUTURISTA
 
     box-shadow:
         0 0 8px var(--primary),
-        0 0 18px rgba(139, 92, 246, 0.55);
+        0 0 18px rgba(101, 214, 196, 0.55);
 }
 
 .orbit-two .orbit-point {
@@ -519,11 +528,11 @@ ESFERA FUTURISTA
     width: 8px;
     height: 8px;
 
-    background: var(--secondary);
+    background: var(--primary-hover);
 
     box-shadow:
-        0 0 8px var(--secondary),
-        0 0 18px rgba(56, 189, 248, 0.5);
+        0 0 8px var(--primary-hover),
+        0 0 18px rgba(138, 228, 214, 0.5);
 }
 
 .orbit-three .orbit-point {
@@ -549,11 +558,11 @@ ESFERA FUTURISTA
 
     border-radius: 50%;
 
-    background: var(--secondary);
+    background: var(--primary-hover);
 
     box-shadow:
-        0 0 9px var(--secondary),
-        0 0 18px rgba(56, 189, 248, 0.45);
+        0 0 9px var(--primary-hover),
+        0 0 18px rgba(138, 228, 214, 0.45);
 }
 
 .particle-one {
@@ -685,7 +694,7 @@ BOTÃO PRINCIPAL
     align-items: center;
     gap: 12px;
 
-    background: var(--primary-strong);
+    background: var(--button-bg);
     color: var(--button-text);
 
     padding: 13px 23px;
@@ -701,7 +710,7 @@ BOTÃO PRINCIPAL
 }
 
 .btn:hover {
-    background: var(--primary-hover);
+    background: var(--button-hover);
     transform: translateY(-3px);
 }
 
@@ -943,7 +952,7 @@ IDENTIDADE DO DEVLAB
 ========================================= */
 
 .project-featured {
-    border-color: rgba(139, 92, 246, 0.55);
+    border-color: rgba(101, 214, 196, 0.55);
 
     background:
         linear-gradient(
@@ -957,7 +966,7 @@ IDENTIDADE DO DEVLAB
     border-color: var(--primary);
 
     box-shadow:
-        0 12px 35px rgba(139, 92, 246, 0.13);
+        0 12px 35px rgba(50, 184, 165, 0.13);
 }
 
 .project-featured-top {
@@ -977,7 +986,7 @@ IDENTIDADE DO DEVLAB
     background: var(--primary-soft);
     color: var(--primary);
 
-    border: 1px solid rgba(139, 92, 246, 0.25);
+    border: 1px solid rgba(101, 214, 196, 0.25);
     border-radius: 20px;
 
     font-size: 13px;
@@ -1007,8 +1016,8 @@ IDENTIDADE DO DEVLAB
     width: 48px;
     height: 48px;
 
-    background: var(--primary-strong);
-    color: #ffffff;
+    background: var(--button-bg);
+    color: var(--button-text);
 
     border-radius: 11px;
 
@@ -1074,10 +1083,10 @@ LINK DO DEVLAB
     min-height: 48px;
     padding: 12px 18px;
 
-    background: var(--primary-strong);
-    color: #ffffff;
+    background: var(--button-bg);
+    color: var(--button-text);
 
-    border: 1px solid var(--primary-strong);
+    border: 1px solid var(--button-bg);
     border-radius: var(--radius-sm);
 
     text-decoration: none;
@@ -1093,8 +1102,8 @@ LINK DO DEVLAB
 }
 
 .project-link:hover {
-    background: var(--primary-hover);
-    border-color: var(--primary-hover);
+    background: var(--button-hover);
+    border-color: var(--button-hover);
 
     transform: translateY(-2px);
 }

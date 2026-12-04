@@ -2,6 +2,7 @@
 /* =========================================
 GERENCIADOR DE TEMA
 Tema escuro / Tema claro
+Identidade visual DEVLAB
 ========================================= */
 
 (() => {
@@ -46,7 +47,7 @@ Tema escuro / Tema claro
         if (themeColor) {
             themeColor.setAttribute(
                 "content",
-                isDark ? "#0b0d12" : "#f4f5f9"
+                isDark ? "#0b1014" : "#f5f7f8"
             );
         }
     }
