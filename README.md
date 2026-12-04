@@ -1,4 +1,3 @@
-
 # Marcos — Site Pessoal
 
 Meu espaço pessoal na web, desenvolvido para reunir minha identidade digital, compartilhar ideias, apresentar meus interesses e centralizar meus principais canais de comunicação.
@@ -37,10 +36,13 @@ O projeto utiliza tecnologias fundamentais da web:
 
 ## 🌐 Acesso
 
-**Site:** [Acessar site pessoal](https://marcosokamoto.github.io/marcos/)
+- **Site pessoal:** [marcosokamoto.github.io](https://marcosokamoto.github.io/)
+- **Portfólio profissional:** [Acessar portfólio](https://marcosokamoto.github.io/portfolio/)
 
+## 📁 Repositórios
 
-*A estrutura pode variar conforme a organização final dos arquivos.*
+- **Site pessoal:** [marcosokamoto.github.io](https://github.com/marcosokamoto/marcosokamoto.github.io)
+- **Portfólio:** [portfolio](https://github.com/marcosokamoto/portfolio)
 
 ## 🚀 Publicação
 
@@ -51,7 +53,6 @@ O site é hospedado gratuitamente pelo **GitHub Pages**, permitindo seu acesso p
 **Marcos Okamoto**
 
 - GitHub: [@marcosokamoto](https://github.com/marcosokamoto)
-- Portfólio: [Acessar portfólio](https://marcosokamoto.github.io/)
 
 ---
 
