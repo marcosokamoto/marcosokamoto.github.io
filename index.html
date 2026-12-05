@@ -14,6 +14,37 @@
     <link rel="stylesheet" href="css/style.css">
 
     <script src="js/script.js" defer></script>
+
+    <style>
+        .platform-name {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .platform-logo {
+            width: 25px;
+            height: 25px;
+            flex: 0 0 25px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .platform-logo svg {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .github-logo {
+            fill: currentColor;
+        }
+
+        .devto-logo {
+            fill: currentColor;
+        }
+    </style>
 </head>
 
 <body>
@@ -188,28 +219,19 @@
                         <span class="card-category">Artigos e tecnologia</span>
                         <span class="card-arrow" aria-hidden="true">↗</span>
                     </div>
-                    <h3>Dev.to</h3>
+
+                    <h3 class="platform-name">
+                        <span class="platform-logo" aria-hidden="true">
+                            <svg class="devto-logo" viewBox="0 0 448 512">
+                                <path d="M448 96v320c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h256c53 0 96 43 96 96ZM120 208H80v96h40c18 0 32-14 32-32v-32c0-18-14-32-32-32Zm-8 32v32h-8v-32h8Zm96-32h-64v96h64v-24h-40v-12h32v-24h-32v-12h40v-24Zm80 0h-28l-12 64-12-64h-28l24 96h32l24-96Zm72 0h-64v96h64v-24h-40v-12h32v-24h-32v-12h40v-24Z"/>
+                            </svg>
+                        </span>
+                        Dev.to
+                    </h3>
+
                     <p>
                         Um espaço para compartilhar experiências, aprendizados
                         e conteúdos sobre tecnologia e desenvolvimento.
-                    </p>
-                    <span class="card-action">Acessar publicações</span>
-                </a>
-
-                <a
-                    class="content-card reveal"
-                    href="https://marcosokamoto.substack.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <div class="card-topline">
-                        <span class="card-category">Textos e reflexões</span>
-                        <span class="card-arrow" aria-hidden="true">↗</span>
-                    </div>
-                    <h3>Substack</h3>
-                    <p>
-                        Um espaço para publicar textos, compartilhar ideias
-                        e desenvolver reflexões sobre temas de interesse.
                     </p>
                     <span class="card-action">Acessar publicações</span>
                 </a>
@@ -234,22 +256,17 @@
                         <span class="card-category">Código e projetos</span>
                         <span class="card-arrow" aria-hidden="true">↗</span>
                     </div>
-                    <h3>GitHub</h3>
-                    <p>Projetos, códigos e experimentos.</p>
-                </a>
 
-                <a
-                    class="content-card social-card reveal"
-                    href="https://www.linkedin.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <div class="card-topline">
-                        <span class="card-category">Presença profissional</span>
-                        <span class="card-arrow" aria-hidden="true">↗</span>
-                    </div>
-                    <h3>LinkedIn</h3>
-                    <p>Minha presença e conexões profissionais.</p>
+                    <h3 class="platform-name">
+                        <span class="platform-logo" aria-hidden="true">
+                            <svg class="github-logo" viewBox="0 0 24 24">
+                                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.05c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.67 1.24 3.32.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.06 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.73 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.77.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.03.77 2.08v3.09c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                            </svg>
+                        </span>
+                        GitHub
+                    </h3>
+
+                    <p>Projetos, códigos e experimentos.</p>
                 </a>
 
                 <a
@@ -262,22 +279,17 @@
                         <span class="card-category">Artigos e tecnologia</span>
                         <span class="card-arrow" aria-hidden="true">↗</span>
                     </div>
-                    <h3>Dev.to</h3>
-                    <p>Artigos, experiências e aprendizados.</p>
-                </a>
 
-                <a
-                    class="content-card social-card reveal"
-                    href="https://bsky.app/profile/marcosdevx.bsky.social"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <div class="card-topline">
-                        <span class="card-category">Conversas e novidades</span>
-                        <span class="card-arrow" aria-hidden="true">↗</span>
-                    </div>
-                    <h3>Bluesky</h3>
-                    <p>Interações e conteúdos do meu interesse.</p>
+                    <h3 class="platform-name">
+                        <span class="platform-logo" aria-hidden="true">
+                            <svg class="devto-logo" viewBox="0 0 448 512">
+                                <path d="M448 96v320c0 53-43 96-96 96H96c-53 0-96-43-96-96V96C0 43 43 0 96 0h256c53 0 96 43 96 96ZM120 208H80v96h40c18 0 32-14 32-32v-32c0-18-14-32-32-32Zm-8 32v32h-8v-32h8Zm96-32h-64v96h64v-24h-40v-12h32v-24h-32v-12h40v-24Zm80 0h-28l-12 64-12-64h-28l24 96h32l24-96Zm72 0h-64v96h64v-24h-40v-12h32v-24h-32v-12h40v-24Z"/>
+                            </svg>
+                        </span>
+                        Dev.to
+                    </h3>
+
+                    <p>Artigos, experiências e aprendizados.</p>
                 </a>
             </div>
         </section>
